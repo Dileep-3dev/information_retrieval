@@ -1,0 +1,30 @@
+# Minimal project-focused ignores
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments created for this project
+.venv/
+venv/
+
+# Environment files with secrets or local overrides
+.env
+.env.*
+local_settings.py
+
+# Local logs and runtime files
+*.log
+logs/
+tmp/
+
+# Database files created during development
+*.sqlite3
+*.db
+
+# Editor/project settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
