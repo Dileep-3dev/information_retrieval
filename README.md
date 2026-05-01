@@ -1,60 +1,125 @@
-# Information Retrieval
+# 🔍 Information Retrieval System
 
-A small, well-documented Python utility demonstrating a working script and reproducible setup.
-## Tech
-- Python 3.8+
-- See `requirements.txt` for dependencies
+A **Streamlit-based Information Retrieval application** that allows users to efficiently search and explore data through an interactive interface.
+Designed with simplicity, modularity, and reproducibility in mind.
 
-## Prerequisites
-- Python 3.8 or newer
-- Git (for cloning and pushing)
+---
 
-## Installation
-1. Clone the repository and enter the folder:
+## 🚀 Features
 
-```powershell
-git clone <REPO_URL>
-cd ExProject
+* 📊 Interactive UI built with **Streamlit**
+* ⚡ Fast and efficient query handling
+* 🧩 Modular Python scripts for easy extension
+* 🔐 Secure configuration using `.env`
+* 📦 Lightweight and easy to set up
+
+---
+
+## 🛠️ Tech Stack
+
+* **Python 3.8+**
+* **Streamlit**
+* Other dependencies listed in `requirements.txt`
+
+---
+
+## 📋 Prerequisites
+
+* Python 3.8 or newer
+* Git installed on your system
+
+---
+
+## ⚙️ Installation
+
+1. **Clone the repository**
+
+```bash
+git clone https://github.com/Dileep-3dev/information_retrieval.git
+cd information_retrieval
 ```
 
-2. Create and activate a virtual environment:
+2. **Create a virtual environment**
 
-```powershell
+```bash
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
 ```
 
-3. Install dependencies:
+3. **Activate the virtual environment**
 
-```powershell
+```bash
+# Windows
+.\.venv\Scripts\Activate.ps1
+
+# macOS/Linux
+source .venv/bin/activate
+```
+
+4. **Install dependencies**
+
+```bash
 pip install -r requirements.txt
 ```
 
-## Configuration
-If the application requires secrets or configuration, create a `.env` file in the project root. Example:
+---
 
-```text
+## 🔑 Configuration
+
+Create a `.env` file in the root directory (if required):
+
+```env
 API_KEY=your_api_key_here
 OTHER_SETTING=value
 ```
 
-.env is ignored by `.gitignore` so secrets remain local.
+> ⚠️ `.env` is ignored via `.gitignore`, so your secrets remain safe.
 
-## Run
-This project is a Streamlit application. Start the app with:
+---
 
-```powershell
+## ▶️ Running the Application
+
+Start the Streamlit app:
+
+```bash
 streamlit run app.py
 ```
 
-To pass script arguments (if supported), add them after `--`:
+Optional arguments (if supported):
 
-```powershell
+```bash
 streamlit run app.py -- --input data/input.json --mode quick
 ```
 
-## Project structure
-- `app.py` — main script / entrypoint
-- `requirements.txt` — runtime dependencies
-- `README.md` — documentation (this file)
-- `list_models.py`, `diag.py` — helper scripts (ignored by `.gitignore`)
+---
+
+## 🧠 How It Works
+
+1. User enters a query via the Streamlit interface
+2. The system processes the input
+3. Relevant information is retrieved and displayed
+
+---
+
+## 📁 Project Structure
+
+```
+information_retrieval/
+│── app.py                # Main application entry point
+│── requirements.txt      # Dependencies
+│── README.md             # Documentation
+│── list_models.py        # Utility script
+│── diag.py               # Diagnostic/helper script
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork the repo and submit a pull request.
+
+---
+
+## 👨‍💻 Author
+
+**Dileep M**
+GitHub: https://github.com/Dileep-3dev
