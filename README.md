@@ -1,4 +1,4 @@
-# ExProject
+# Information Retrieval
 
 A small, well-documented Python utility demonstrating a working script and reproducible setup.
 ## Tech
@@ -58,16 +58,3 @@ streamlit run app.py -- --input data/input.json --mode quick
 - `requirements.txt` — runtime dependencies
 - `README.md` — documentation (this file)
 - `list_models.py`, `diag.py` — helper scripts (ignored by `.gitignore`)
-
-## Example resume bullets
-- Implemented `ExProject`, a Python utility that [brief description]; authored the main application in `app.py`, documented setup and usage, and managed dependencies with `requirements.txt`.
-- Improved repo hygiene by adding a focused `.gitignore` and clear developer setup instructions.
-
-## Next steps I can do for you
-- Add a short demo (screenshot or GIF) and usage examples in the README
-- Commit & push these changes to GitHub (provide the repo URL if you'd like me to run the commands)
-- Add basic unit tests and CI configuration
-
-## License
-MIT — change to your preferred license.
-
