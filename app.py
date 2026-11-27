@@ -1,4 +1,17 @@
 import streamlit as st
+
+# The page header is drawn before the heavy imports below. Importing
+# LangChain, Chroma and sentence-transformers takes 30-60 seconds on a cold
+# start, and Streamlit cannot render anything until the script reaches its
+# first command - so without this the page just looks blank and broken.
+st.set_page_config(page_title="DocuMind Enterprise RAG", page_icon="🧠", layout="wide")
+st.title("🧠 DocuMind Enterprise RAG")
+st.markdown(
+    "Advanced RAG architecture featuring **Multi-Query Retrieval** (Query Expansion) "
+    "and **Map-Reduce Summarization**."
+)
+_boot_status = st.empty()
+_boot_status.info("Loading language-model libraries - the first run takes 30-60 seconds...")
 import os
 import tempfile
 import json
@@ -467,12 +480,8 @@ set_llm_cache(InMemoryCache())
 # Load environment variables
 load_dotenv()
 
-# --- Page Configuration ---
-st.set_page_config(page_title="DocuMind Enterprise RAG", page_icon="🧠", layout="wide")
-
-st.title("🧠 DocuMind Enterprise RAG")
-st.markdown("Advanced RAG architecture featuring **Multi-Query Retrieval** (Query Expansion) and **Map-Reduce Summarization**.")
-
+# Header was already drawn at the top of this file, before the slow imports.
+_boot_status.empty()
 # Check for API Key
 if not os.environ.get("GOOGLE_API_KEY"):
     st.error("⚠️ GOOGLE_API_KEY is missing. Please add your Gemini API key to a `.env` file.")
